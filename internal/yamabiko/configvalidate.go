@@ -290,9 +290,9 @@ func validateEndpointList(d *conf.Doc) error {
 		if active := strings.TrimSpace(d.Str("active", "")); active != "" && !seen[active] {
 			return fmt.Errorf("active node %q does not exist", active)
 		}
-		if proxyListen(d) != "" {
-			return fmt.Errorf("socks-listen needs exits/server; nodes are not supported in socks mode yet")
-		}
+		// A subscription's nodes work in SOCKS mode too: the selected node
+		// (active, or the first) supplies its own server, password and
+		// transport to the proxy's client.
 		return nil
 	}
 	if d.Has("exits") {

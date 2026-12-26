@@ -367,6 +367,7 @@ func run(path string, verbose bool) {
 	cfg, nodes, exitNames, addrs := pre.cfg, pre.nodes, pre.exitNames, pre.addrs
 	tunAddr, tunName := pre.tunAddr, pre.tunName
 	activeNode, haveNode := pre.activeNode, pre.haveNode
+	activeNodeBuild := pre.activeNodeBuild
 
 	// SOCKS/HTTP "system proxy" mode: no TUN, no admin — a netstack originates
 	// proxied connections over the tunnel. Mutually exclusive with the TUN path.
@@ -374,7 +375,18 @@ func run(path string, verbose bool) {
 		ctx, stop := untilStopped()
 		defer stop()
 		go settle(ctx)
-		if err := runSocksMode(ctx, doc, cfg, addrs, exitNames, socksAddr, path, nil); err != nil {
+		socksCfg, socksAddrs, socksExits := cfg, addrs, exitNames
+		if haveNode {
+			// Subscription nodes carry their own credentials and transport.
+			a, err := net.ResolveUDPAddr("udp", activeNodeBuild.Addr)
+			if err != nil {
+				log.Fatalf("yamabiko: socks mode node %q: %v", activeNode.Name, err)
+			}
+			socksCfg = activeNodeBuild.Cfg
+			socksAddrs = []*net.UDPAddr{a}
+			socksExits = []string{activeNode.Name}
+		}
+		if err := runSocksMode(ctx, doc, socksCfg, socksAddrs, socksExits, socksAddr, path, nil); err != nil {
 			log.Fatalf("yamabiko: socks mode: %v", err)
 		}
 		return
