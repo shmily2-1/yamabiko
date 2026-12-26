@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package flows keeps a book of connections: each one yamabiko ends here and
 // opens again elsewhere, by which way it went, and how much has gone each way.

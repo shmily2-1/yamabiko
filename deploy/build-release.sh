@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 #
 # Build the release archives for one version.
 # Usage: deploy/build-release.sh VERSION [os/arch ...]

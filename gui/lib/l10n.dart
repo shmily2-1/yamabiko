@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 //
 // The panel's words, in English, Chinese and Japanese. The English text is its
 // own key: tr('Check') is "Check" in English and what a language's table gives

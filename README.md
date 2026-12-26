@@ -577,20 +577,14 @@ wire protocol, specified in that repository's `PROTOCOL.md`. `yamabiko
 
 If yamabiko is useful to you, you can send USDT or USDC on Solana to
 `AQ4poB1f5ur8Q2AaRPVoMwq5ZkTLGYBMy7HPe3DW3YwQ`.
-It is a thank-you: it buys no support and no commercial licence.
+It is a thank-you: it buys no support.
 
 ## License
 
-The [PolyForm Noncommercial License 1.0.0](LICENSE)
-(`PolyForm-Noncommercial-1.0.0`): a source-available licence, not an
-open-source one. In short, and the licence text is what counts: anyone may
-use, change and pass on yamabiko for a noncommercial purpose, such as
-personal study, research and experiments, or a hobby project, and so may
-charities, schools, public research organisations and government
-institutions. Any commercial use, including use inside a company or a paid
-service built on it, needs a separate licence from the author: ask through
-this repository's issues. Copies passed on carry the licence and the
-`Required Notice:` line in [NOTICE](NOTICE).
+The [MIT License](LICENSE) (`MIT`): anyone may use, change, pass on, sell and
+build on yamabiko for any purpose, commercial use included, with no separate
+licence needed. Copies passed on carry the licence and copyright notice in
+[LICENSE](LICENSE).
 
 The libraries it is built from keep their own licences (BSD-style for the Go
 standard library and golang.org/x, Apache 2.0 for gVisor and google/btree);

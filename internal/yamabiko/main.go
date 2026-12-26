@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package yamabiko is tsubasa's client, the whole of the command of that name
 // (cmd/yamabiko calls Main) and what other programs build on (RunProxy): a TUN

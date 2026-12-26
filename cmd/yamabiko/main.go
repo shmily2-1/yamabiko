@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command yamabiko is the client: a VPN (TUN) or a SOCKS/HTTP proxy over a
 // tsubasa tunnel, with split routing and a control plane for the panel. All

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command trialexit is an exit for trying a client against: a tunnel server
 // that takes streams, with no adapter and no privileges, a page behind it to

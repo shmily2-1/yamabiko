@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package appengine is the data plane of routing by application. It sits
 // between the TUN device and the tunnel: every outbound packet is classified

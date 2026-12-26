@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 """Draw this repository's stars and forks over time, as stars.svg and stars-dark.svg.
 
 usage: draw.py OUT   (GITHUB_REPOSITORY and GH_TOKEN in the environment)

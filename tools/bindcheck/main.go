@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command bindcheck runs the tests under a Go toolchain whose net package
 // binds no socket anywhere but the loopback, and names what tried to.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command approbe classifies the machine's live connections with the real
 // per-app router (internal/procmatch + internal/approute) and prints the bucket

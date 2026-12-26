@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 //
 // The names page: which way names go, and the rules that say so. yamabiko reads
 // the DNS questions on its adapter; a name a rule names goes the way the rule

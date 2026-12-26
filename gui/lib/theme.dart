@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 //
 // How the panel looks. yamabiko and tsubasa are named for two Shinkansen
 // services, and the panel is drawn the way a railway draws things for its

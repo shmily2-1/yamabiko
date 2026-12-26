@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command gencountries makes the table of each country's IPv4 networks that
 // yamabiko has built in (internal/countries), from the delegation tables the

@@ -11,4 +11,4 @@ PRODUCT_NAME = Yamabiko
 PRODUCT_BUNDLE_IDENTIFIER = io.github.afk-in-rl.yamabiko
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = AFK-in-RL. PolyForm Noncommercial 1.0.0.
+PRODUCT_COPYRIGHT = AFK-in-RL. MIT License.

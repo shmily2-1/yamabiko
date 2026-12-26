@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 #
 # yamabiko's adapter mode on Windows, as an administrator, against the test
 # exit on the same machine. As tools/macos/e2e-yamabiko.sh: one documentation

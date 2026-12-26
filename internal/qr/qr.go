@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package qr draws QR codes (ISO/IEC 18004) of short texts -- the links a
 // device's proxy app imports -- as a PNG or as text for a terminal. Byte mode,

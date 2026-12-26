@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command zipdir writes ROOT/NAME.zip from the directory ROOT/NAME, as a zip
 // that depends on its contents alone: names in order, one time, fixed modes,

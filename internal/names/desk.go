@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package names decides, name by name, which way traffic goes: through the
 // tunnel or outside it. It does that where the name is still known, at the DNS

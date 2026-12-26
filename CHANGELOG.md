@@ -810,9 +810,8 @@ of either release candidate works with it.
 The first release candidate, and the first under this name in a repository of
 its own: until now yamabiko was developed inside tsubasa's.
 
-It is released under the PolyForm Noncommercial License 1.0.0: free to use,
-change and pass on for any noncommercial purpose; commercial use needs a
-licence from the author (see the README).
+It is released under the MIT License: free to use, change, pass on and sell
+for any purpose, commercial use included (see the README).
 
 ### What 1.x promises
 

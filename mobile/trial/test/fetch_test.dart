@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Apart from the widget tests: under their binding every HTTP request is
 // answered 400 without leaving the process.

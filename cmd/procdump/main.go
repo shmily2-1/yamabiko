@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command procdump prints the OS connection table with each flow's owning
 // process — a manual check that internal/procmatch resolves flows to the right

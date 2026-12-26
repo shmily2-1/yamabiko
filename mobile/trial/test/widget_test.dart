@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';

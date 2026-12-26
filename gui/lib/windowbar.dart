@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 //
 // The panel's own title bar. The window has no system title bar: the bar
 // across the top of the panel is what the window is moved by, and carries

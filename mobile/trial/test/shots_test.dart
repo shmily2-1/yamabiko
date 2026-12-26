@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Pictures of the screen at the sizes it is laid out for, to look at: not a
 // check. Run with the folder to put them in,

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // What someone trying the application sends with an issue: the versions,
 // what happened, the configuration and the end of the log -- without the

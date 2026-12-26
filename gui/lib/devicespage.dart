@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 //
 // The devices page: the keys other devices on the network give to use this
 // machine's SOCKS5 entry, each with the address to type in or to scan. A key

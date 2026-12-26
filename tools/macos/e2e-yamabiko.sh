@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 #
 # yamabiko's adapter mode on macOS, as root, against the test exit on the same
 # machine. One documentation network goes into the tunnel and every other

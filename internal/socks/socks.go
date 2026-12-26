@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package socks is a local inbound proxy: a combined SOCKS5 and HTTP-CONNECT
 // server on one port. It is the "system proxy" mode — apps that speak SOCKS/HTTP

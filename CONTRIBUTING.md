@@ -17,9 +17,8 @@ For code:
 
 ## What you agree to by sending a change
 
-The project is under the [PolyForm Noncommercial License 1.0.0](LICENSE), and
-the author also gives separate licences for commercial use. So that a change
-from outside can be part of both, by opening a pull request you state that:
+The project is under the [MIT License](LICENSE). So that a change from
+outside can be part of it, by opening a pull request you state that:
 
 1. the change is your own work, or you have the right to submit it; and
 2. the author may use, change and distribute it under this project's licence

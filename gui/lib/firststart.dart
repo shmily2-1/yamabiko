@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 //
 // The first start: a server's link, or the address of a subscription, is all
 // yamabiko asks for. What it makes of it is a configuration nobody has to see.
