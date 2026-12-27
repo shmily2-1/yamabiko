@@ -112,12 +112,6 @@ mtu = 80
 [fec]
 enabled = true
 `},
-		{"nodes in socks mode", `
-password = "pw"
-nodes = ["tsubasa://pw@127.0.0.1:15300#n"]
-tun-addr = "10.9.0.2/24"
-socks-listen = "127.0.0.1:1080"
-`},
 		{"bad mtu type", strings.Replace(base, `server = "127.0.0.1:15300"`, "mtu = nope\nserver = \"127.0.0.1:15300\"", 1)},
 		{"missing tun addr", `password = "pw"` + "\n" + `server = "127.0.0.1:15300"` + "\n"},
 		{"network tun address", strings.Replace(base, `tun-addr = "10.9.0.2/24"`, `tun-addr = "10.9.0.0/24"`, 1)},
@@ -164,6 +158,22 @@ socks-listen = "127.0.0.1:1080"
 	}
 	if err := validateYamabikoDoc(d); err != nil {
 		t.Fatalf("SOCKS config without tun-addr: %v", err)
+	}
+}
+
+func TestValidateSocksModeAllowsSubscriptionNodes(t *testing.T) {
+	t.Setenv("TSUBASA_PASSWORD", "")
+	d, err := conf.Parse([]byte(`
+password = "pw"
+nodes = ["tsubasa://pw@127.0.0.1:15300#n"]
+tun-addr = "10.9.0.2/24"
+socks-listen = "127.0.0.1:1080"
+`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := validateYamabikoDoc(d); err != nil {
+		t.Fatalf("SOCKS config with subscription nodes: %v", err)
 	}
 }
 
