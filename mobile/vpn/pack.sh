@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 #
 #     sh pack.sh YamabikoVPN.app yamabiko-vpn-unsigned.ipa
 #

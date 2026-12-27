@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 // Package approute decides, per network flow, how it should leave the machine:
 // proxied through the tsubasa tunnel (the default), sent direct out the

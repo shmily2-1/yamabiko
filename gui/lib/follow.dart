@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // How a page is kept as yamabiko has it: told when there is something new,
 // not asking every second.

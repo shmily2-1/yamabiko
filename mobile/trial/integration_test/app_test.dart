@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 // The application as it is installed, core and all, on a simulator or a
 // phone: it starts the core, fetches a page through the tunnel and stops.

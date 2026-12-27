@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // What was typed and not saved is not lost by looking at another page, and a
 // save changes what was changed and nothing that was saved elsewhere since.

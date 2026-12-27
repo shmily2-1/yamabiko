@@ -7,7 +7,7 @@ PublisherUrl: https://github.com/AFK-in-RL
 PublisherSupportUrl: https://github.com/AFK-in-RL/yamabiko/issues
 PackageName: yamabiko
 PackageUrl: https://github.com/AFK-in-RL/yamabiko
-License: MIT
+License: PolyForm Noncommercial 1.0.0
 LicenseUrl: https://github.com/AFK-in-RL/yamabiko/blob/v{{VERSION}}/LICENSE
 ShortDescription: A client for tsubasa tunnels, with split routing and a desktop panel.
 Description: |-

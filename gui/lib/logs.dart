@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // What yamabiko logged, read from its control plane (GET /logs) a second at a
 // time while this page is open.

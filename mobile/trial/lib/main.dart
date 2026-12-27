@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 // The trial: yamabiko's proxy mode running inside an iOS application, to see
 // that the Go core runs on a phone and what it costs. It opens no VPN: the

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 // Package procmatch maps a network flow to the OS process that owns it. It is
 // the foundation of per-app routing: when the policy router sees a new flow it

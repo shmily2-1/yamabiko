@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // The connections page: what each program is connected to just now, by which
 // way and how fast (GET /flows), the busiest first; and the way a site goes,

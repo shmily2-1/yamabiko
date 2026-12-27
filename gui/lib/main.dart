@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // yamabiko — Flutter control panel for the tsubasa client (yamabiko-core).
 //

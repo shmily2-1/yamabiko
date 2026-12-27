@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 // Package mobile is yamabiko's proxy mode behind the few calls a phone
 // application makes: start it with a configuration, ask how it is doing, stop

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // The settings: the configuration as a form. The file itself is one switch
 // away, for whoever would rather write it.

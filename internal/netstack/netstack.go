@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 // Package netstack is the native "direct" data plane for per-app routing. A
 // gVisor userspace TCP/IP stack terminates the direct-bucket flows the router

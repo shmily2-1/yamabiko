@@ -34,11 +34,11 @@ buildGoModule (finalAttrs: {
     homepage = "https://github.com/AFK-in-RL/yamabiko";
     changelog = "https://github.com/AFK-in-RL/yamabiko/releases/tag/v${finalAttrs.version}";
     license = {
-      shortName = "mit";
-      fullName = "MIT License";
-      spdxId = "MIT";
-      url = "https://opensource.org/license/mit/";
-      free = true;
+      shortName = "polyform-noncommercial-100";
+      fullName = "PolyForm Noncommercial License 1.0.0";
+      spdxId = "PolyForm-Noncommercial-1.0.0";
+      url = "https://polyformproject.org/licenses/noncommercial/1.0.0/";
+      free = false;
       redistributable = true;
     };
     mainProgram = "yamabiko";

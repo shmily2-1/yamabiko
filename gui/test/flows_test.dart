@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 import 'package:flutter/gestures.dart';
 import 'package:flutter_test/flutter_test.dart';

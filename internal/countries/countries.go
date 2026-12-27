@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 // Package countries holds the IPv4 networks registered to each country, as the
 // five regional registries' delegation tables have them: what yamabiko keeps

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // The boards the panel is made of: a station sign for the exit in use, a row of
 // service marks for all of them, a board of tracks for a session with several

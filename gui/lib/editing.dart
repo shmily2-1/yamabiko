@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // What the pages with something to fill in share: what was changed and not
 // saved stays while another page is looked at, a save writes what was changed

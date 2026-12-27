@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // Starting the core from the panel. The panel and yamabiko itself are two
 // programs: yamabiko owns the adapter and the routes and needs administrator
