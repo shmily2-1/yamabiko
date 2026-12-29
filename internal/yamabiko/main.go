@@ -470,7 +470,7 @@ func run(path string, verbose bool) {
 			socksAddrs = []*net.UDPAddr{a}
 			socksExits = []string{activeNode.Name}
 		}
-		if err := runSocksMode(ctx, doc, socksCfg, socksAddrs, socksExits, socksAddr, path, nil); err != nil {
+		if err := runSocksMode(ctx, doc, socksCfg, socksAddrs, socksExits, socksAddr, path, nil, haveNode); err != nil {
 			anew.Fatalf("yamabiko: socks mode: %v", err)
 		}
 		return

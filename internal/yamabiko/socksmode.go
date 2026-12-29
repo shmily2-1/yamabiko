@@ -96,7 +96,7 @@ func (d streamDialer) DialContext(ctx context.Context, network, addr string) (ne
 //
 // It runs until parent is done or the inbound fails. ready, when not nil, is
 // called once the inbound is listening, with the address it listens on.
-func runSocksMode(parent context.Context, doc *conf.Doc, cfg relay.Config, addrs []*net.UDPAddr, exitNames []string, socksAddr, cfgPath string, ready func(net.Addr)) error {
+func runSocksMode(parent context.Context, doc *conf.Doc, cfg relay.Config, addrs []*net.UDPAddr, exitNames []string, socksAddr, cfgPath string, ready func(net.Addr), fromNode bool) error {
 	if len(addrs) == 0 {
 		return errors.New("socks-listen needs exits/server (nodes not supported in socks mode yet)")
 	}
@@ -131,11 +131,13 @@ func runSocksMode(parent context.Context, doc *conf.Doc, cfg relay.Config, addrs
 	go ns.Run(ctx)
 	app := &originatorApp{ns: ns, q: q, wake: make(chan struct{}, 1)}
 
-	tp, err := parseYamabikoTransport(doc.Str("transport", "udp"))
-	if err != nil {
-		return err
+	if !fromNode {
+		tp, err := parseYamabikoTransport(doc.Str("transport", "udp"))
+		if err != nil {
+			return err
+		}
+		cfg.Transport = relayTransportForYamabiko(tp)
 	}
-	cfg.Transport = relayTransportForYamabiko(tp)
 	client := relay.NewPacketClient(app, addrs, cfg, doc.Dur("keepalive", defaultKeepalive))
 	var changed <-chan struct{} // from here on, for it may be long until the exit answers
 	if cfgPath != "" {

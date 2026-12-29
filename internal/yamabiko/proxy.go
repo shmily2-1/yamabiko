@@ -39,7 +39,7 @@ func RunProxy(ctx context.Context, config []byte, ready func(listening net.Addr)
 	if err != nil {
 		return err
 	}
-	return runSocksMode(ctx, doc, pre.cfg, pre.addrs, pre.exitNames, listen, "", ready)
+	return runSocksMode(ctx, doc, pre.cfg, pre.addrs, pre.exitNames, listen, "", ready, false)
 }
 
 // proxyListen is where yamabiko listens as a proxy, and empty when it is a
